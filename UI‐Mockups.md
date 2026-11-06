@@ -84,8 +84,6 @@
       <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_qrscanner.png" width="200"><br>
       <em>Entrant scan QR code</em>
     </td>
-
-
   </tr>
 <table>
 

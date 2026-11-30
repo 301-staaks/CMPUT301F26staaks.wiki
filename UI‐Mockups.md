@@ -163,7 +163,7 @@
 <table>
 <tr>
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_mainpage.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/c3e19682-7770-41d1-a606-c43e9c74d31c" />
 <em>Admin main page</em>
 </td>
 <td align="center" valign="top" width="200">
@@ -171,19 +171,15 @@
 <em>Admin list of all users</em>
 </td>
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_ownerlist.png" width="200"><br>
-<em>Admin list of all owners</em>
-</td>
-<td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_viewprofile.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/f121bf17-cfaa-4159-88cd-b28a983333cb" />
 <em>Admin view user profile</em>
 </td>
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_notificationlist.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/f940425e-45fb-405a-80ea-14ba8bf216c3" />
 <em>Admin view all notifications</em>
 </td> 
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_messagelist.png" width="200"><br> 
+<img src="https://github.com/user-attachments/assets/599ad76c-4714-4169-a07c-6f0016b26437" />
 <em>Admin view all messages</em> 
 </td>
 </tr>
@@ -191,20 +187,21 @@
 <table>
 <tr>
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_viewconversation.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/13ceecf2-a51f-4440-bd8e-623d0554f1e4" />
 <em>Admin view conversations</em>
 </td>
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_viewcampsite.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/56d3310a-5cd8-4e0a-be1a-7043fdc8814f" />
 <em>Admin view campsite</em>
 </td>
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_viewimages.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/9baec00f-9cf3-4ccc-9a2b-3ca3014f2118" />
 <em>Admin view all images</em>
 </td>
 
 </tr>
 </table>
+
 
 
 

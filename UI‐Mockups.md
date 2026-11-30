@@ -92,7 +92,7 @@
 <table>
  <tr>
   <td align="center" valign="top" width="200">
-   <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_mainpage.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/85b622b1-ef57-447b-9f77-9a0da95655d0" />
    <em>Owner main page</em>
   </td>
  <td align="center" valign="top" width="200">
@@ -107,33 +107,30 @@
  <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_cancelledreservations.png" width="200"><br> <em>Owner list of cancelled reservations</em>
  </td>
  <td align="center" valign="top" width="200">
- <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_campsitepreview.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/a6abb47e-30e6-4234-87d9-e4e32fcac19c" />
  <em>Owner campsite preview</em>
  </td> 
 <td align="center" valign="top" width="200">
- <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_createcampsite.png" width="200"><br> 
+<img src="https://github.com/user-attachments/assets/11016bdb-b9c0-440c-b097-e1c6fd397e2f" />
 <em>Owner creating a campsite (part 1)</em> 
 </td>
  </tr>
  <tr> <td align="center" valign="top" width="200">
  <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_createcampsite2.png" width="200"><br>
  <em>Owner creating a campsite (part 2)</em> </td>
- <td align="center" valign="top" width="200">
- <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_createcampsite3.png" width="200"><br>
- <em>Owner creating a campsite (part 3)</em>
  </td>
  <td align="center" valign="top" width="200"> 
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_lotterylist.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/98852cfa-3a33-47bf-adec-76781fdaa976" />
  <em>Owner lottery list</em> 
 </td> 
 <td align="center" valign="top" width="200">
- <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_createlottery.png" width="200"><br> 
+<img src="https://github.com/user-attachments/assets/ac73b7c2-60ca-40fb-8df9-e0f74d72e1df" />
 <em>Owner creating a lottery</em> </td> <td align="center" valign="top" width="200"> 
 <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_pastlotteries.png" width="200"><br> 
 <em>Owner list of past lotteries</em>
  </td>
  <td align="center" valign="top" width="200"> 
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_waitlist.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/e3d044f7-f65b-4f2b-a047-a0d966330ad4" />
  <em>Owner viewing lottery waitlist</em> 
 </td> 
 </tr> 
@@ -147,11 +144,11 @@
  <em>Owner conversation</em>
  </td>
  <td align="center" valign="top" width="200">
- <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_sentnotifications.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/16390867-f8b2-4cf9-a845-fffedb894c22" />
  <em>Owner list of sent notifications</em>
  </td> 
 <td align="center" valign="top" width="200"> 
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/owner/o_sendnotification.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/4974ea62-e3b7-4636-80b9-346507ff6dd0" />
  <em>Owner sending a notification</em> </td> 
 </tr> 
 </table>

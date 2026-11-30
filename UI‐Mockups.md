@@ -167,7 +167,7 @@
 <em>Admin main page</em>
 </td>
 <td align="center" valign="top" width="200">
-<img width="488" height="1096" alt="Screenshot 2026-11-29 193227" src="https://github.com/user-attachments/assets/19830658-02bf-4714-997f-e96c00d3cdee" />
+<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_userlist.png" width="200"><br>
 <em>Admin list of all users</em>
 </td>
 <td align="center" valign="top" width="200">
@@ -179,9 +179,7 @@
 <em>Admin view user profile</em>
 </td>
 <td align="center" valign="top" width="200">
-<img src="https://
-<img width="488" height="1096" alt="Screenshot 2026-11-29 193227" src="https://github.com/user-attachments/assets/cde52537-2aca-436c-a716-8e33fbd3991a" />
-github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_notificationlist.png" width="200"><br>
+<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_notificationlist.png" width="200"><br>
 <em>Admin view all notifications</em>
 </td> 
 <td align="center" valign="top" width="200">

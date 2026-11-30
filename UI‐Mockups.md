@@ -167,7 +167,7 @@
 <em>Admin main page</em>
 </td>
 <td align="center" valign="top" width="200">
-<img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/admin/a_userlist.png" width="200"><br>
+<img src="https://github.com/user-attachments/assets/87e85156-d20b-42e7-8665-5b5f7135dc6e" />
 <em>Admin list of all users</em>
 </td>
 <td align="center" valign="top" width="200">
@@ -205,6 +205,7 @@
 
 </tr>
 </table>
+
 
 
 

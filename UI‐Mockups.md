@@ -198,6 +198,10 @@
 <img src="https://github.com/user-attachments/assets/9baec00f-9cf3-4ccc-9a2b-3ca3014f2118" />
 <em>Admin view all images</em>
 </td>
+<td align="center" valign="top" width="200">
+<img src="https://github.com/user-attachments/assets/5248f5be-9f23-447c-95af-e32141d660d4" />
+<em>Admin view all reviews</em>
+</td>
 
 </tr>
 </table>

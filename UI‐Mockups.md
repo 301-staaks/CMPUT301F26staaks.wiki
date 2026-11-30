@@ -2,25 +2,29 @@
 
 <table>
 <tr>
-    <td align="center" valign="top" width="200">
-      <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_mainpage.png" width="200"><br>
+    <td align="center" valign="top" width="200">      
+<img src="https://github.com/user-attachments/assets/62695a8a-6246-4d6b-8f1e-92ba63866d0f" />
       <em>Entrant main page (campsite list)</em>
     </td>
     <td align="center" valign="top" width="200">
       <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_settings.png" width="200"><br>
       <em>Entrant profile and settings</em>
     </td>
-    <td align="center" valign="top" width="200">
-      <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_filters.png" width="200"><br>
+    <td align="center" valign="top" width="200">      
+<img src="https://github.com/user-attachments/assets/64725795-a91f-45af-a555-89e685807208" />
       <em>Entrant adding filters to campsite list</em>
     </td>
-    <td align="center" valign="top" width="200">
-      <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_filtered.png" width="200"><br>
+    <td align="center" valign="top" width="200">      
+<img src="https://github.com/user-attachments/assets/8002d798-5335-4a3c-8658-eeae39fffa01" />
       <em>Entrant campsite list with filters active</em>
     </td>
-    <td align="center" valign="top" width="200">
-      <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_campsitedetails.png" width="200"><br>
+    <td align="center" valign="top" width="200">    
+<img src="https://github.com/user-attachments/assets/37a24bae-5eaf-4f44-b476-af4512eeb713" />
       <em>Entrant viewing campsite</em>
+    </td>
+<td align="center" valign="top" width="200">    
+<img src="https://github.com/user-attachments/assets/06d69f87-f14b-4f7e-8523-8843ea1fb45e" />
+      <em>Entrant campsite reviews</em>
     </td>
     <td align="center" valign="top" width="200">
       <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_joinmultipledraws.png" width="200"><br>
@@ -48,16 +52,12 @@
       <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_typingmessage.png" width="200"><br>
       <em>Entrant typing new message</em>
     </td>
-    <td align="center" valign="top" width="200">
-      <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_notifications.png" width="200"><br>
+    <td align="center" valign="top" width="200">    
+<img src="https://github.com/user-attachments/assets/fa72e942-88fa-42ec-b96c-329b53aae753" />
       <em>Entrant notifications</em>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="200">
-      <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_clearednotifications.png" width="200"><br>
-      <em>Entrant empty notification screen</em>
-    </td>
     <td align="center" valign="top" width="200">
       <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_lotterylist.png" width="200"><br>
       <em>Entrant lottery list</em>
@@ -80,8 +80,8 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="200">
-      <img src="https://github.com/301-staaks/CMPUT301F26staaks/blob/main/doc/ui/mockups/entrant/e_qrscanner.png" width="200"><br>
+    <td align="center" valign="top" width="200">      
+<img src="https://github.com/user-attachments/assets/f2c845a4-e9eb-4898-8d66-c38f8369cb0d" />
       <em>Entrant scan QR code</em>
     </td>
   </tr>
